@@ -1,0 +1,4 @@
+# Example file. Copy this to known_macs.txt and replace with your own devices.
+# Format: MAC  Name   (name is optional)
+00:11:22:33:44:55  Example router
+AA:BB:CC:DD:EE:01  Example phone
